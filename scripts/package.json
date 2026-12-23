@@ -1,0 +1,24 @@
+{
+  "name": "sculta-reel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vertical 3D explainer reel: Sculta models, Three.js animation, ElevenLabs voice",
+  "scripts": {
+    "voice": "node voice.mjs",
+    "models": "node tools/build-models.mjs",
+    "still": "node tools/still.mjs",
+    "audit": "node tools/audit.mjs",
+    "render": "node render.mjs",
+    "verify": "node tools/verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^5.3.1",
+    "mediabunny": "1.66.8",
+    "puppeteer-core": "26.3.0",
+    "three": "0.188.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
